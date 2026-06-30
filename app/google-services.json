@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "357674292262",
+    "project_id": "auto-234d3",
+    "storage_bucket": "auto-234d3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:357674292262:android:fcb97839e94569aa43c2e7",
+        "android_client_info": {
+          "package_name": "com.example.autocomposeapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0xi3nf_JPAII2SoyIJzlWqYtVMqCi2uo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
